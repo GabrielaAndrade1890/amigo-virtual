@@ -1,7 +1,8 @@
 #ideia inicial(não significa ser o projeto final)
 import time
 
-print('Olá sou seu amigo virtual, é um prazer lhe conhecer :D')
+#Apresentações
+print('Olá sou seu amigo virtual, é um prazer lhe conhecer ( ˙ᗜ˙ )')
 time.sleep(2)
 nome_jogador = input('Vamos se apresentar, qual é seu nome? ')
 time.sleep(2)
@@ -16,4 +17,4 @@ if confimar_nome == 's':
 else:
     nome_jogador=input('Repita seu nome novamente: ')
 
-print(f'Prazer lhe conhecer {nome_jogador}!')
+print(f'Prazer lhe conhecer {nome_jogador}! (˶ᵔ ᵕ ᵔ˶)')
